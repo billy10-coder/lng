@@ -1,0 +1,37 @@
+
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+  display:flex;
+  justify-content:center;
+  align-items: center;
+  background-color: #0077cc;
+  color: white;
+  padding: 1rem 2rem;
+}
+
+.nav-buttons button {
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: white;
+  color: #121111;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.nav-buttons button:hover {
+  background-color: #4009d8;
+}
+
+
+.main-content {
+  padding: 2rem;
+  color: #8bf0b2;
+}
